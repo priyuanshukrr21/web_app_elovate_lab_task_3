@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Books CRUD App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📚 Books CRUD App</h1>
+
+    <div class="form-box">
+      <input type="text" id="title" placeholder="Enter Book Title" />
+      <input type="text" id="author" placeholder="Enter Author Name" />
+      <button onclick="addBook()">Add Book</button>
+    </div>
+
+    <h2>All Books</h2>
+    <div id="bookList" class="book-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
